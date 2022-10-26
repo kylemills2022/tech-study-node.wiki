@@ -1,6 +1,8 @@
 所需要修改的文件位于tech-study-node-master\bin\index.ts
 将定时任务部分的代码改成下面所示：
-```(async (currentSchedule, i) => {
+```
+  // 定时任务
+  scheduleList.forEach(async (currentSchedule, i) => {
     // console.log(
     //   `${i + 1} / ${SCHEDULE_CONFIG.length} | 时间: ${currentSchedule.timeText}`
     // );
@@ -16,4 +18,7 @@
       shared.log.finish();
     // });
   });
-};```
+};
+// 开始任务
+startSchedule();
+```
