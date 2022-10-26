@@ -1,0 +1,19 @@
+所需要修改的文件位于tech-study-node-master\bin\index.ts
+将定时任务部分的代码改成下面所示：
+```(async (currentSchedule, i) => {
+    // console.log(
+    //   `${i + 1} / ${SCHEDULE_CONFIG.length} | 时间: ${currentSchedule.timeText}`
+    // );
+    // schedule.scheduleJob(currentSchedule.cron, async () => {
+      // 开始日志
+      shared.log.start();
+      shared.log.info(
+        `正在执行 ${chalk.blueBright(currentSchedule.nick)} 的定时任务...`
+      );
+      // 处理任务
+      await handleSchedule(currentSchedule);
+      // 结束日志
+      shared.log.finish();
+    // });
+  });
+};```
